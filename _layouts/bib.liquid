@@ -4,19 +4,24 @@
   Jang Lab override of the al_folio_core publication entry: plain text.
   Line 1: title. Line 2: authors · venue, year · note · links.
   KIST-period titles get a soft wine color (.pub-kist); "Under review" entries show no year;
-  arXiv entries show "arXiv" (linked) without the identifier;
-  KIST journal papers link the journal name instead of a trailing "link".
+  KIST papers carry their link (arXiv or publisher page) on the title, and the venue
+  (journal or "arXiv") is plain italic in the body text color.
 {%- endcomment -%}
 {%- assign note_lc = entry.note | downcase -%}
-{%- if entry.period == 'kist' and entry.html and entry.journal -%}
-  {%- assign venue_link = entry.html -%}
-{%- else -%}
-  {%- assign venue_link = nil -%}
+{%- assign title_link = nil -%}
+{%- if entry.period == 'kist' -%}
+  {%- if entry.arxiv -%}
+    {%- capture title_link %}https://arxiv.org/abs/{{ entry.arxiv }}{% endcapture -%}
+  {%- elsif entry.html -%}
+    {%- assign title_link = entry.html -%}
+  {%- endif -%}
 {%- endif -%}
 {%- assign author_count = entry.author_array | size -%}
 {%- assign author_limit = site.max_author_limit | default: author_count -%}
 <div class="pub{% if entry.period == 'kist' %} pub-kist{% endif %}" id="{{ entry.key }}">
-  <div class="pub-title">{{ entry.title }}</div>
+  <div class="pub-title">
+    {%- if title_link %}<a href="{{ title_link }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif -%}
+  </div>
   <div class="pub-meta">
     {%- for author in entry.author_array limit: author_limit -%}
       {%- if author.last == 'others' -%}
@@ -54,10 +59,10 @@
         , et al.
       {%- endif -%}
     {%- endif %}
-    {%- if entry.arxiv %}
+    {%- if entry.arxiv and title_link %}
+      · <em class="pub-venue">arXiv</em>
+    {%- elsif entry.arxiv %}
       · <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>
-    {%- elsif venue_link %}
-      · <a href="{{ venue_link }}"><em>{{ entry.journal }}</em></a>
     {%- elsif entry.journal %}
       · <em>{{ entry.journal }}</em>
     {%- elsif entry.booktitle %}
@@ -65,7 +70,7 @@
     {%- endif -%}
     {%- unless note_lc contains 'under review' %}, {{ entry.year }}{% endunless %}
     {%- if entry.note %} · {{ entry.note }}{% endif -%}
-    {%- if entry.html and venue_link == nil %}
+    {%- if entry.html and title_link == nil %}
       · <a href="{{ entry.html }}">link</a>
     {%- endif -%}
     {%- if entry.pdf %}

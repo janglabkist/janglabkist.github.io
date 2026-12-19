@@ -347,6 +347,20 @@ html[data-theme="dark"] body .pub-kist .pub-title {
   color: #e8a9bb;
 }
 
+html body .pub-kist .pub-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+html body .pub-kist .pub-title a:hover {
+  text-decoration: underline;
+}
+
+/* KIST venue (journal or arXiv): plain italic in the body text color */
+html body .pub-kist .pub-meta em {
+  color: var(--global-text-color);
+}
+
 html body .pub-meta {
   font-size: 0.92rem;
   color: var(--global-text-color-light);
