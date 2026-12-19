@@ -256,6 +256,7 @@ html body .navbar-brand.title::before {
 
 /* Recruiting note on the home page */
 html body .join-banner {
+  display: flow-root;
   margin: 1.5rem 0;
   padding: 0.9rem 1.1rem;
   border-radius: 12px;
@@ -335,4 +336,10 @@ html body .alumni {
 /* Publications: section headings */
 html body .pub-period {
   margin-top: 2rem;
+}
+
+/* Home: text under the PI photo in the body font, not monospace */
+html body .profile .more-info,
+html body .profile .more-info p {
+  font-family: "Manrope", sans-serif;
 }
