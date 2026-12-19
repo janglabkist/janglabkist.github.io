@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg # replace assets/img/prof_pic.jpg with the PI photo (square, 800px+)
   image_circular: false
   more_info: >
-    <p><b>Jaeson Jang (장재선)</b></p>
+    <p><b>Jaeson Jang, Ph.D. (장재선)</b></p>
     <p>Principal Investigator</p>
     <p>L7213, KIST</p>
 
