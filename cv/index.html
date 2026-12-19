@@ -43,14 +43,14 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "Papers from Jang Lab, newest first.",
+          description: "* equal contribution, † corresponding author",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-people",
           title: "people",
-          description: "Members of Jang Lab.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
@@ -64,14 +64,14 @@ ninja.data = [{
           },
         },{id: "nav-join-us",
           title: "join us",
-          description: "We are looking for curious people who want to understand minds, human and artificial.",
+          description: "We&#39;re open to all positions.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/join/";
           },
         },{id: "nav-contact",
           title: "contact",
-          description: "How to reach and find Jang Lab.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/contact/";
@@ -98,37 +98,50 @@ ninja.data = [{
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
           
         },
-      },{id: "news-welcome-to-the-new-jang-lab-website",
-          title: 'Welcome to the new Jang Lab website.',
+      },{id: "news-seonwoo-jeonsoo-and-yena-joined-the-lab-as-undergraduate-interns-welcome",
+          title: 'Seonwoo, Jeonsoo and Yena joined the lab as undergraduate interns. Welcome!',
           description: "",
-          section: "News",},{id: "projects-human-easy-llm-hard",
-          title: 'Human-easy, LLM-hard',
-          description: "Everyday reasoning that comes naturally to people but not to language models.",
+          section: "News",},{id: "news-yechan-presented-a-poster-at-the-fens-forum",
+          title: 'Yechan presented a poster at the FENS Forum.',
+          description: "",
+          section: "News",},{id: "news-jeonsoo-and-yena-wrapped-up-their-internships-and-headed-back-to-school-see-you",
+          title: 'Jeonsoo and Yena wrapped up their internships and headed back to school. See...',
+          description: "",
+          section: "News",},{id: "news-hyeonji-joined-the-lab-as-an-undergraduate-intern-welcome",
+          title: 'Hyeonji joined the lab as an undergraduate intern. Welcome!',
+          description: "",
+          section: "News",},{id: "news-yechan-won-a-poster-award-at-the-annual-meeting-of-the-korean-society-for-computational-neuroscience-congratulations",
+          title: 'Yechan won a poster award at the annual meeting of the Korean Society...',
+          description: "",
+          section: "News",},{id: "news-jaeson-gave-an-invited-talk-at-the-korean-physical-society-kps-how-number-sense-emerges-from-natural-images",
+          title: 'Jaeson gave an invited talk at the Korean Physical Society (KPS): “How Number...',
+          description: "",
+          section: "News",},{id: "projects-humans-vs-llms-what-39-s-easy-for-us-but-hard-for-ai",
+          title: 'Humans vs. LLMs: What&amp;#39;s easy for us but hard for AI?',
+          description: "LLMs excel at many tasks, yet fail at things humans find trivial, like counting or avoiding sycophancy. We study why, and how to fix it.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_human_easy_llm_hard/";
-            },},{id: "projects-quantity-and-structure",
-          title: 'Quantity and structure',
-          description: "How number, proportion and other abstract quantities are represented in brains and neural networks.",
+              window.location.href = "/projects/1_humans_vs_llms/";
+            },},{id: "projects-social-change-what-tips-a-society",
+          title: 'Social change: What tips a society?',
+          description: "Sometimes a small trigger is enough to shift a whole society. We investigate the principles behind these tipping points.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_quantity_representations/";
-            },},{id: "projects-brains-and-machines",
-          title: 'Brains and machines',
-          description: "Where the internal representations of AI models match the brain, and where they part ways.",
+              window.location.href = "/projects/2_social_tipping/";
+            },},{id: "projects-number-sense-how-does-it-arise",
+          title: 'Number sense: How does it arise?',
+          description: "Humans and animals grasp &quot;how many&quot; at a glance, without counting. We study how this ability emerges in brains and neural networks.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_brains_and_machines/";
+              window.location.href = "/projects/3_number_sense/";
+            },},{id: "projects-eeg-what-can-brain-signals-tell-us",
+          title: 'EEG: What can brain signals tell us?',
+          description: "We analyze EEG data to read the state of the mind, from cognition to mental health. These methods lay the groundwork for future brain–computer interface (BCI) technologies.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_eeg/";
             },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%54%4F%44%4F@%6B%69%73%74.%72%65.%6B%72", "_blank");
-        },
-      },{
-        id: 'social-scholar',
-        title: 'Google Scholar',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://scholar.google.com/citations?user=TODO", "_blank");
+          window.open("mailto:%6A%61%65%73%6F%6E%6A%61%6E%67@%6B%69%73%74.%72%65.%6B%72", "_blank");
         },
       },{
         id: 'social-github',
@@ -143,13 +156,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("/feed.xml", "_blank");
-        },
-      },{
-        id: 'social-kist',
-        title: 'Kist',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.kist.re.kr", "_blank");
         },
       },{
       id: 'light-theme',
