@@ -1,13 +1,13 @@
-# Research page cards: topic (first line), question (second line), text.
+# Research page items, top to bottom: topic (first line), question (second line), text.
 - topic: "Humans vs. LLMs:"
   question: "What's easy for us but hard for AI?"
   text: LLMs excel at many tasks, yet fail at things humans find trivial, like counting or avoiding sycophancy. We study why, and how to fix it.
-- topic: "Social change:"
-  question: What tips a society?
-  text: Sometimes a small trigger is enough to shift a whole society. We investigate the principles behind these tipping points.
 - topic: "Number sense:"
   question: How does it arise?
   text: Humans and animals grasp "how many" at a glance, without counting. We study how this ability emerges in brains and neural networks.
+- topic: "Social change:"
+  question: What tips a society?
+  text: Sometimes a small trigger is enough to shift a whole society. We investigate the principles behind these tipping points.
 - topic: "EEG:"
   question: What can brain signals tell us?
   text: We analyze EEG data to read the state of the mind, from cognition to mental health. These methods lay the groundwork for future brain–computer interface (BCI) technologies.

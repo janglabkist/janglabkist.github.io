@@ -238,43 +238,64 @@ html body h3 {
   letter-spacing: -0.01em;
 }
 
-/* Menu bar: bubble icon before the lab name, on every page */
+/* Menu bar: logo (bubble icon + Jang Lab + @ KIST BSI) on every page */
 html body .navbar-brand.title {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 800 !important;
-  letter-spacing: -0.02em;
+  gap: 0.55rem;
+  padding: 0.2rem 0;
 }
 
 html body .navbar-brand.title::before {
   content: "";
-  width: 1.7rem;
-  height: 1.55rem;
+  width: 2.3rem;
+  height: 2.1rem;
   background: url("../img/logo_icon.svg") no-repeat center / contain;
 }
 
-/* Research: plain cards, no links */
-html body .research-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
+html body .brand-text {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1;
+}
+
+html body .brand-name {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--global-text-color);
+}
+
+html body .brand-sub {
+  margin-top: 0.2rem;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--global-text-color-light);
+}
+
+/* Research: full-width items, one below another */
+html body .research-list {
   margin: 0.5rem 0 2rem;
 }
 
-html body .research-card {
-  padding: 1.25rem 1.4rem;
-  border: 1px solid var(--global-divider-color);
-  border-radius: 12px;
+html body .research-item {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--global-divider-color);
 }
 
-html body .research-card h3 {
+html body .research-item:last-child {
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+html body .research-item h3 {
   font-size: 1.3rem;
   line-height: 1.35;
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.5rem;
 }
 
-html body .research-card p {
+html body .research-item p {
   margin: 0;
 }
 

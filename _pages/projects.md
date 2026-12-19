@@ -7,9 +7,9 @@ nav: true
 nav_order: 1
 ---
 
-<div class="research-grid">
+<div class="research-list">
   {% for r in site.data.research %}
-    <div class="research-card">
+    <div class="research-item">
       <h3>{{ r.topic }}<br>{{ r.question }}</h3>
       <p>{{ r.text }}</p>
     </div>

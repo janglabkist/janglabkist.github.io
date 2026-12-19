@@ -15,7 +15,7 @@
       {%- else -%}
         {%- assign last_clean = author.last | regex_replace: '[*∗†‡§¶‖&^]', '' -%}
         {%- assign last_html = author.last | regex_replace: '([*∗†‡§¶‖&^]+)', '<sup>\1</sup>' -%}
-        {%- if site.scholar.last_name contains last_clean and site.scholar.first_name contains author.first -%}
+        {%- if entry.bold_all == 'true' or site.scholar.last_name contains last_clean and site.scholar.first_name contains author.first -%}
           <b>
             {{- author.first }}
             {{ last_html -}}

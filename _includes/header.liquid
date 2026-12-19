@@ -17,7 +17,10 @@
               {{- site.last_name -}}
             {% endif %}
           {% else %}
-            {{- site.title -}}
+            <span class="brand-text">
+              <span class="brand-name">{{- site.title -}}</span>
+              <span class="brand-sub">@ KIST BSI</span>
+            </span>
           {% endif %}
         </a>
       {% elsif site.enable_navbar_social %}

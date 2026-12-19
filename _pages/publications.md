@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: "* equal contribution, † corresponding author"
+description: "* equal contribution, † co-corresponding authors"
 nav: true
 nav_order: 2
 ---
