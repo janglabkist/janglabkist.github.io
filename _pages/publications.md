@@ -11,8 +11,6 @@ nav_order: 2
 
 <div class="publications">
 
-<h2 class="pub-period">At KIST</h2>
-
 {% bibliography --query @*[period=kist] %}
 
 <h2 class="pub-period">Before KIST</h2>

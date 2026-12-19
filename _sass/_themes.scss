@@ -299,6 +299,23 @@ html body .research-item p {
   margin: 0;
 }
 
+/* Research question topic (up to the colon): odd items wine, even items dark navy */
+html body .research-item:nth-child(odd) .research-topic {
+  color: #7b1e3a;
+}
+
+html body .research-item:nth-child(even) .research-topic {
+  color: #1f2d5a;
+}
+
+html[data-theme="dark"] body .research-item:nth-child(odd) .research-topic {
+  color: #f2a7bc;
+}
+
+html[data-theme="dark"] body .research-item:nth-child(even) .research-topic {
+  color: #a9bdf0;
+}
+
 /* Publications: plain text list */
 html body .pub-period {
   font-size: 1.4rem;
