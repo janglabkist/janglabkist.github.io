@@ -3,10 +3,13 @@
 {%- comment -%}
   Jang Lab override of the al_folio_core publication entry: plain text.
   Line 1: title. Line 2: authors · venue, year · note · links.
+  KIST-period titles get a soft wine color (.pub-kist); "Under review" entries show no year;
+  arXiv entries show "arXiv" (linked) without the identifier.
 {%- endcomment -%}
+{%- assign note_lc = entry.note | downcase -%}
 {%- assign author_count = entry.author_array | size -%}
 {%- assign author_limit = site.max_author_limit | default: author_count -%}
-<div class="pub" id="{{ entry.key }}">
+<div class="pub{% if entry.period == 'kist' %} pub-kist{% endif %}" id="{{ entry.key }}">
   <div class="pub-title">{{ entry.title }}</div>
   <div class="pub-meta">
     {%- for author in entry.author_array limit: author_limit -%}
@@ -46,13 +49,13 @@
       {%- endif -%}
     {%- endif %}
     {%- if entry.arxiv %}
-      · <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv:{{ entry.arxiv }}</a>
+      · <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>
     {%- elsif entry.journal %}
       · <em>{{ entry.journal }}</em>
     {%- elsif entry.booktitle %}
       · <em>{{ entry.booktitle }}</em>
     {%- endif -%}
-    , {{ entry.year }}
+    {%- unless note_lc contains 'under review' %}, {{ entry.year }}{% endunless %}
     {%- if entry.note %} · {{ entry.note }}{% endif -%}
     {%- if entry.html %}
       · <a href="{{ entry.html }}">link</a>

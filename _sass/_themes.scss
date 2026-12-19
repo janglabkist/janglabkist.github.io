@@ -338,6 +338,15 @@ html body .pub-title {
   font-weight: 600;
 }
 
+/* KIST-period titles: soft wine so they stand apart from the bold author list */
+html body .pub-kist .pub-title {
+  color: #8a3550;
+}
+
+html[data-theme="dark"] body .pub-kist .pub-title {
+  color: #e8a9bb;
+}
+
 html body .pub-meta {
   font-size: 0.92rem;
   color: var(--global-text-color-light);
