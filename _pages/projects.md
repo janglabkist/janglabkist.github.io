@@ -2,7 +2,7 @@
 layout: page
 title: research
 permalink: /research/
-description: Questions we are working on. Each card opens a short page with figures and related papers.
+description: Questions we are working on.
 nav: true
 nav_order: 1
 horizontal: true

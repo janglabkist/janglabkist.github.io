@@ -343,3 +343,14 @@ html body .profile .more-info,
 html body .profile .more-info p {
   font-family: "Manrope", sans-serif;
 }
+
+html body .profile .more-info p {
+  display: block;
+  margin: 0;
+}
+
+/* Research cards: smaller titles */
+html body .projects .card-title {
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
