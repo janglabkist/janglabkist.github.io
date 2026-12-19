@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Seonwoo, Jeongsoo and Yena joined the lab as undergraduate interns. Welcome!
+Welcome! Seonwoo, Jeongsoo and Yena joined the lab as undergraduate interns.

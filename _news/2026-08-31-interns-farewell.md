@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Jeongsoo and Yena wrapped up their internships and headed back to school. See you!
+See you! Jeongsoo and Yena wrapped up their internships and headed back to school.

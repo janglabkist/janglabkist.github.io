@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Hyeonji joined the lab as an undergraduate intern. Welcome!
+Welcome! Hyeonji joined the lab as an undergraduate intern.

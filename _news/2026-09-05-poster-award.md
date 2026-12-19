@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Yechan won a poster award at the annual meeting of the Korean Society for Computational Neuroscience. Congratulations!
+Congratulations! Yechan won a poster award at the annual meeting of the Korean Society for Computational Neuroscience.
