@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Papers from Jang Lab, newest first.
+description: "* equal contribution, † corresponding author"
 nav: true
 nav_order: 2
 ---
@@ -15,6 +15,12 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+<h2 class="pub-period">At KIST</h2>
+
+{% bibliography --query @*[period=kist] %}
+
+<h2 class="pub-period">Before KIST</h2>
+
+{% bibliography --query @*[period=prekist] %}
 
 </div>

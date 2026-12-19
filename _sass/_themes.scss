@@ -262,3 +262,77 @@ html body .join-banner {
   background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
   border: 1px solid color-mix(in srgb, var(--global-theme-color) 25%, transparent);
 }
+
+/* People page */
+html body .pi-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin: 1rem 0 2rem;
+}
+
+html body .pi-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+html body .pi-card > div {
+  flex: 1 1 260px;
+}
+
+html body .pi-card h3 {
+  margin: 0 0 0.25rem;
+}
+
+html body .pi-card .ko,
+html body .person .role,
+html body .pi-card .role {
+  color: var(--global-text-color-light);
+  font-weight: 500;
+}
+
+html body .people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 2rem;
+}
+
+html body .person {
+  text-align: center;
+}
+
+html body .person .avatar {
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 0.6rem;
+  border-radius: 50%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
+}
+
+html body .person .name {
+  font-weight: 700;
+}
+
+html body .person .role {
+  font-size: 0.9rem;
+}
+
+html body .alumni {
+  padding-left: 1.1rem;
+}
+
+/* Publications: section headings */
+html body .pub-period {
+  margin-top: 2rem;
+}

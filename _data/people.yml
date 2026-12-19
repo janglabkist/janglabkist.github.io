@@ -1,0 +1,26 @@
+# People page data. Add a photo later with  photo: people/filename.jpg  (file in assets/img/people/)
+
+members:
+  - name: Hyeonsu Lee
+    initials: HL
+    role: Postdoctoral researcher
+  - name: Yechan Cho
+    initials: YC
+    role: Master's student
+  - name: Seonwoo Choi
+    initials: SC
+    role: Undergraduate intern
+  - name: Hyeonji Lee
+    initials: HL
+    role: Undergraduate intern
+
+alumni:
+  - name: Yena Kim
+    role: Undergraduate intern
+    period: Summer 2026
+  - name: Jeonsoo Ahn
+    role: Undergraduate intern
+    period: Summer 2026
+  - name: Emma Deneuville
+    role: Intern
+    period: Spring–Summer 2025
