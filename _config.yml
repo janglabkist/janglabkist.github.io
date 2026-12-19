@@ -6,12 +6,11 @@ title: Jang Lab # shown in the menu bar and browser tab
 first_name: Jaeson
 middle_name:
 last_name: Jang
-contact_note: >
-  Email is the best way to reach us. Prospective students, please see the Join us page.
+contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Jang Lab at the Brain Science Institute, KIST. We study what humans find easy but AI still finds hard.
 footer_text: >
-  Jang Lab · Brain Science Institute, Korea Institute of Science and Technology (KIST).
+  Jang Lab · Brain Science Institute, Korea Institute of Science and Technology.
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>, hosted on GitHub Pages.
 keywords: Jang Lab, KIST, Brain Science Institute, AI, large language models, computational neuroscience, cognition
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -96,10 +95,10 @@ al_folio:
 
 navbar_fixed: true
 footer_fixed: true
-search_enabled: true
+search_enabled: false
 socials_in_search: true
 posts_in_search: true
-bib_search: true
+bib_search: false
 
 # Dimensions
 max_width: 930px
@@ -376,7 +375,7 @@ scholar:
   details_link: Details
 
   query: "@*"
-  group_by: year
+  group_by: none
   group_order: descending
 
 # Display different badges withs stats for your publications

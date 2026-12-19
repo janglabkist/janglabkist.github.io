@@ -238,7 +238,7 @@ html body h3 {
   letter-spacing: -0.01em;
 }
 
-/* Menu bar: bubble icon before the lab name */
+/* Menu bar: bubble icon before the lab name, on every page */
 html body .navbar-brand.title {
   display: inline-flex;
   align-items: center;
@@ -254,14 +254,59 @@ html body .navbar-brand.title::before {
   background: url("../img/logo_icon.svg") no-repeat center / contain;
 }
 
-/* Recruiting note on the home page */
-html body .join-banner {
-  display: flow-root;
-  margin: 1.5rem 0;
-  padding: 0.9rem 1.1rem;
+/* Research: plain cards, no links */
+html body .research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 0.5rem 0 2rem;
+}
+
+html body .research-card {
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--global-divider-color);
   border-radius: 12px;
-  background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
-  border: 1px solid color-mix(in srgb, var(--global-theme-color) 25%, transparent);
+}
+
+html body .research-card h3 {
+  font-size: 1.3rem;
+  line-height: 1.35;
+  margin: 0 0 0.6rem;
+}
+
+html body .research-card p {
+  margin: 0;
+}
+
+/* Publications: plain text list */
+html body .pub-period {
+  font-size: 1.4rem;
+  margin: 2rem 0 0.75rem;
+}
+
+html body .publications ol.bibliography {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+html body .publications ol.bibliography li {
+  margin: 0 0 0.9rem;
+  padding: 0;
+  border: 0;
+}
+
+html body .pub-title {
+  font-weight: 600;
+}
+
+html body .pub-meta {
+  font-size: 0.92rem;
+  color: var(--global-text-color-light);
+}
+
+html body .pub-meta b {
+  color: var(--global-text-color);
 }
 
 /* People page */
@@ -289,73 +334,12 @@ html body .pi-card h3 {
 }
 
 html body .pi-card .ko,
-html body .person .role,
-html body .pi-card .role {
+html body .pi-card .role,
+html body .person .role {
   color: var(--global-text-color-light);
   font-weight: 500;
 }
 
-html body .people-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 1.5rem;
-  margin: 1rem 0 2rem;
-}
-
-html body .person {
-  text-align: center;
-}
-
-html body .person .avatar {
-  width: 112px;
-  height: 112px;
-  margin: 0 auto 0.6rem;
-  border-radius: 50%;
-  object-fit: cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: var(--global-theme-color);
-  background: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
-}
-
-html body .person .name {
-  font-weight: 700;
-}
-
-html body .person .role {
-  font-size: 0.9rem;
-}
-
-html body .alumni {
-  padding-left: 1.1rem;
-}
-
-/* Publications: section headings */
-html body .pub-period {
-  margin-top: 2rem;
-}
-
-/* Home: text under the PI photo in the body font, not monospace */
-html body .profile .more-info,
-html body .profile .more-info p {
-  font-family: "Manrope", sans-serif;
-}
-
-html body .profile .more-info p {
-  display: block;
-  margin: 0;
-}
-
-/* Research cards: smaller titles */
-html body .projects .card-title {
-  font-size: 1.35rem;
-  line-height: 1.3;
-}
-
-/* People page: positions and education */
 html body .cv-cols {
   display: flex;
   flex-wrap: wrap;
@@ -386,4 +370,23 @@ html body .cv-list li {
 html body .cv-list li span {
   flex: 0 0 5.5rem;
   color: var(--global-text-color-light);
+}
+
+html body .people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem 1.5rem;
+  margin: 1rem 0 2rem;
+}
+
+html body .person .name {
+  font-weight: 700;
+}
+
+html body .person .role {
+  font-size: 0.9rem;
+}
+
+html body .alumni {
+  padding-left: 1.1rem;
 }

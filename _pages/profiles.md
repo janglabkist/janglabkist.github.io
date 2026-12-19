@@ -48,15 +48,11 @@ nav_order: 3
 <div class="people-grid">
   {% for p in site.data.people.members %}
     <div class="person">
-      {% if p.photo %}
-        <img class="avatar" src="{{ '/assets/img/' | append: p.photo | relative_url }}" alt="{{ p.name }}">
-      {% else %}
-        <div class="avatar" aria-hidden="true">{{ p.initials }}</div>
-      {% endif %}
+
       <div class="name">{{ p.name }}</div>
       <div class="role">{{ p.role }}</div>
     </div>
-  {% endfor %}
+{% endfor %}
 </div>
 
 <h2>Alumni</h2>
