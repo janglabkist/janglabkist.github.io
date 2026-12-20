@@ -12,10 +12,8 @@ nav_order: 3
   <div>
     <h3>Jaeson Jang, Ph.D. <span class="ko">장재선</span></h3>
     <p class="role">Principal Investigator</p>
-    <p>
-      Jaeson leads Jang Lab at the Brain Science Institute, KIST, and is an Assistant Professor at UST. He studies humans and AI side by side, from
-      number sense to large language models.
-    </p>
+    <p>Jaeson leads Jang Lab at the Brain Science Institute, KIST, and is an Assistant Professor at UST.</p>
+    <p>We study humans and AI side by side, from number sense to sycophancy.</p>
     <p>
       <a href="mailto:jaesonjang@kist.re.kr">jaesonjang@kist.re.kr</a> ·
       <a href="https://scholar.google.com/citations?user=2f7KAdQAAAAJ">Google Scholar</a>
