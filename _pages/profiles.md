@@ -37,7 +37,7 @@ nav_order: 3
     <h4>Education</h4>
     <ul class="cv-list">
       <li><span>2020</span> <div>Ph.D., Bio and Brain Engineering, KAIST<br>(Advisor: Se-Bum Paik)</div></li>
-      <li><span>2016</span> M.S., Bio and Brain Engineering, KAIST</li>
+      <li><span>2016</span> <div>M.S., Bio and Brain Engineering, KAIST<br>(Advisor: Se-Bum Paik)</div></li>
       <li><span>2014</span> B.S., Bio and Brain Engineering and Mathematical Sciences, KAIST</li>
     </ul>
   </div>

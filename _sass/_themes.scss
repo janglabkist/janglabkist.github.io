@@ -299,13 +299,13 @@ html body .research-item p {
   margin: 0;
 }
 
-/* Research question topic (up to the colon): odd items wine, even items dark navy */
+/* Research question topic (up to the colon): odd items wine, even items blue */
 html body .research-item:nth-child(odd) .research-topic {
   color: #7b1e3a;
 }
 
 html body .research-item:nth-child(even) .research-topic {
-  color: #1f2d5a;
+  color: #2a4fb0;
 }
 
 html[data-theme="dark"] body .research-item:nth-child(odd) .research-topic {
@@ -313,7 +313,13 @@ html[data-theme="dark"] body .research-item:nth-child(odd) .research-topic {
 }
 
 html[data-theme="dark"] body .research-item:nth-child(even) .research-topic {
-  color: #a9bdf0;
+  color: #9db8ff;
+}
+
+/* Home subtitle: PI line under the institute name */
+html body .post-header .desc .home-pi {
+  display: inline-block;
+  margin-top: 0.25rem;
 }
 
 /* Publications: plain text list */
