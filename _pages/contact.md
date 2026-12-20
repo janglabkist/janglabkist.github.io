@@ -16,5 +16,5 @@ nav_order: 5
 
 ### Join us
 
-We welcome **postdocs, graduate students and undergraduate interns** who are curious about humans, AI, or both.
+We welcome **postdocs, graduate students and undergraduate interns** who are curious about humans, AI, or both.<br>
 Please send your interests and CV to **[jaesonjang@kist.re.kr](mailto:jaesonjang@kist.re.kr)**.

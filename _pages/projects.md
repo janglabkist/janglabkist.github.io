@@ -11,7 +11,7 @@ nav_order: 1
   {% for r in site.data.research %}
     <div class="research-item">
       <h3><span class="research-topic">{{ r.topic }}</span> {{ r.question }}</h3>
-      <p>{{ r.text }}</p>
+      <p>{{ r.text | replace: ". ", ".<br>" }}</p>
     </div>
   {% endfor %}
 </div>
