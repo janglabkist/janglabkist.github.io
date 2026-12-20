@@ -27,8 +27,8 @@ nav_order: 3
   <div>
     <h4>Positions</h4>
     <ul class="cv-list">
-      <li><span>2025–</span> Assistant Professor, Division of Bio-Medical Science, UST</li>
-      <li><span>2024–</span> Senior Researcher (PI), Brain Science Institute, KIST</li>
+      <li><span>2025–</span> <div>Assistant Professor<br>Division of Bio-Medical Science, UST</div></li>
+      <li><span>2024–</span> <div>Senior Researcher (PI)<br>Brain Science Institute, KIST</div></li>
       <li><span>2022–2024</span> <div>Postdoctoral Researcher, Brown University<br>(Advisor: Thomas Serre)</div></li>
       <li><span>2020–2021</span> Research Scientist, Looxid Labs</li>
     </ul>

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Yechan presented a poster at the FENS Forum.
+Yechan presented a poster at the FENS Forum.<br>Title: Pretraining on natural images separates numerosity and proportion representations
